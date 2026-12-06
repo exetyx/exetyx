@@ -8,4 +8,4 @@
 <a href="https://t.me/RedPlugin"><img src="moon-lab.svg" alt="moon lab" /></a><br/>
 <a href="https://t.me/exteraHandbot"><img src="extera-hand.svg" alt="extera hand" /></a>
 <br clear="left"/>
-
+<img src="wave.svg" width="100%" alt="" />
