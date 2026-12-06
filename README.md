@@ -4,7 +4,7 @@
 
 </div>
 
-<img align="left" src="https://github-readme-stats.shion.dev/api?username=exetyx&theme=date_night&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+<img align="left" src="code.svg" width="430" height="195" alt="main.py" />
 <a href="https://t.me/RedPlugin"><img src="moon-lab.svg" alt="moon lab" /></a><br/>
 <a href="https://t.me/exteraHandbot"><img src="extera-hand.svg" alt="extera hand" /></a>
 <br clear="left"/>
