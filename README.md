@@ -10,7 +10,8 @@
       <img src="https://github-readme-stats.shion.dev/api?username=exetyx&theme=date_night&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
     </td>
     <td valign="bottom">
-      <a href="https://t.me/RedPlugin"><img src="moon-lab.svg" alt="moon lab" /></a>
+      <a href="https://t.me/RedPlugin"><img src="moon-lab.svg" alt="moon lab" /></a><br/>
+      <a href="https://t.me/exteraHandbot"><img src="extera-hand.svg" alt="extera hand" /></a>
     </td>
   </tr>
 </table>
