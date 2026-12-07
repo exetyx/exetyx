@@ -9,3 +9,4 @@
 <a href="https://t.me/exteraHandbot"><img src="extera-hand.svg" alt="extera hand" /></a>
 <br clear="left"/>
 <img src="wave.svg" width="100%" alt="" />
+
